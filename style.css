@@ -1,0 +1,87 @@
+.PlayerImage{
+    width: 350x;
+    height: 600px;
+    
+    
+}
+
+.PlayersName{
+    color: whitesmoke;
+    
+}
+.m{
+    display: inline-block;
+}
+
+    
+#title{
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  border: 3px,solid,red;
+  background-color: rgb(214, 28, 28);
+
+  
+}
+
+html{
+    background-color: whitesmoke;
+}
+
+#LaligaTable{
+    text-align: center;
+    text-decoration: underline;
+}
+
+.Stat{
+  width: 300px;
+  height: 340px;
+  background-color: #2acbae;
+  font-size: 50px;
+  padding: 130px;
+  font-family: "Smooch Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400px;
+  font-style: normal;
+  position: relative;
+  left: 800px;
+  bottom:  600px;
+}
+
+#you{
+    background-color: black;
+    width: 100%;
+    margin: 0px;
+    position: relative;
+    bottom: 40px;
+    right:7px ;
+}
+
+#divi{
+    background-color: blueviolet;
+    width: 100%;
+    margin: 0;
+    position: relative;
+    bottom: 21px;
+    right: 7px;
+}
+
+#Players{
+    color: whitesmoke;
+    text-align: center;
+}
+
+.Individual{
+    position: relative;
+    top: 300px;
+}
+
+#Stadium{
+    color: whitesmoke;
+    position: relative;
+    left: 1px;
+    text-align: center;
+}
+
